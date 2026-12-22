@@ -1,11 +1,12 @@
-\documentclass[10pt, a4paper]{article}
+\documentclass[11pt, a4paper]{article}
 
 \usepackage[top=1.2cm, bottom=1.8cm, left=1.5cm, right=1.5cm]{geometry}
 \usepackage{hyperref}
 \usepackage{enumitem}
 \usepackage{titlesec}
-\usepackage{fontenc}
-\usepackage{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[utf8]{inputenc}
 \usepackage{parskip}
 \usepackage{xcolor}
 \usepackage{graphicx}
@@ -23,14 +24,15 @@
 \titlespacing{\section}{0pt}{6pt}{4pt}
 
 \setlist[itemize]{noitemsep, topsep=2pt, leftmargin=1.2em}
+\setlist[enumerate]{itemsep=3pt, topsep=2pt, leftmargin=1.6em}
 
-% Footer
+% Footer (preserved from the original template)
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
 \fancyfoot[C]{\small The updated version of this document is available at \href{https://adityamitra5102.github.io/resume-short.pdf}{\underline{https://adityamitra5102.github.io/resume-short.pdf}}}
 
-% QR code bottom right on every page
+% QR code bottom right on every page (requires the original qrcode.png)
 \AddToShipoutPictureBG{%
   \AtPageLowerLeft{%
     \hspace{\dimexpr\paperwidth-2.0cm\relax}%
@@ -38,152 +40,166 @@
   }%
 }
 
+\newcommand{\cvlink}[2]{\href{#1}{\underline{#2}}}
+\newcommand{\entry}[3]{\noindent\textbf{#1} $\cdot$ #2\hfill\textit{#3}\par}
+\newcommand{\subhead}[1]{\par\smallskip\noindent\textbf{#1}\par\nopagebreak[4]}
+
 \begin{document}
 
-% ── HEADER ──────────────────────────────────────────────────────────────────
+% HEADER
 \begin{center}
     {\LARGE\bfseries Aditya Mitra}\\[4pt]
-    {\small Cybersecurity Researcher · Security Engineer · FIDO2/Passkeys Specialist}\\[4pt]
+    {\small Erasmus Mundus Scholar $\cdot$ Applied Cryptography and Systems Security}\\[4pt]
     {\small
-        \href{mailto:adityamitra5102@gmail.com}{\underline{adityamitra5102@gmail.com}} ·
-        \href{https://www.linkedin.com/in/AdityaMitra5102}{\underline{LinkedIn}} ·
-        \href{https://adityamitra5102.github.io}{\underline{Website}} ·
-        \href{https://scholar.google.com/citations?user=oXPSCNUAAAAJ}{\underline{Google Scholar}} ·
-        \href{https://orcid.org/0000-0002-9612-0810}{\underline{ORCID}} ·
-        \href{https://www.credly.com/users/aditya-mitra.a830b75a/badges}{\underline{Credly}}
+        \cvlink{mailto:adityamitra5102@gmail.com}{adityamitra5102@gmail.com} $\cdot$
+        \cvlink{https://adityamitra5102.github.io}{Website} $\cdot$
+        \cvlink{https://github.com/AdityaMitra5102}{GitHub} $\cdot$
+        \cvlink{https://scholar.google.com/citations?user=oXPSCNUAAAAJ}{Google Scholar} $\cdot$
+        \cvlink{https://orcid.org/0000-0002-9612-0810}{ORCID} $\cdot$
+        \cvlink{https://www.linkedin.com/in/AdityaMitra5102}{LinkedIn}
     }
 \end{center}
 
-\vspace{4pt}
+% RESEARCH INTERESTS
+\section*{Research Interests}
+Applied cryptography, post-quantum cryptography, cryptographic protocol design, anonymous communication networks, decentralized identity and authentication, and systems security.
 
-% ── INTRO ───────────────────────────────────────────────────────────────────
-\noindent
-I make secure systems. I make systems secure. My work spans passwordless authentication, applied cryptography, and systems security --- from the first physical FIDO2 security key with post-quantum cryptography to enterprise authentication infrastructure and open-source security tooling. Erasmus Mundus Scholar in Applied Cybersecurity, active researcher with 15+ publications across IEEE, Springer, and Elsevier, and currently contributing to Nitrokey GmbH's security stack.
-
-% ── EDUCATION ───────────────────────────────────────────────────────────────
+% EDUCATION
 \section*{Education}
 
-\noindent\textbf{M.Sc. in Cybersecurity} · Erasmus Mundus Joint Masters (CyberMACS) · 2025 -- Present\\
-Kadir Has University, Istanbul, Turkey\\
-\textit{Erasmus Mundus Scholar}
-
-\vspace{4pt}
-
-\noindent\textbf{B.Tech. in Computer Science and Engineering} (Specialization: Robotics) · CGPA: 8.32 · 2020 -- 2024\\
-VIT-AP University, Andhra Pradesh, India
-
-% ── EXPERIENCE ──────────────────────────────────────────────────────────────
-\section*{Experience}
-
-\noindent\textbf{Software Development Intern} · Nitrokey GmbH · June 2026 -- Present
+\noindent\textbf{M.Sc. in Applied Cybersecurity (Erasmus Mundus, CyberMACS)}\hfill\textit{2025 -- Sept. 2027 (Expected)}\\
+Kadir Has University, Istanbul, T\"urkiye; Ss. Cyril and Methodius University, Skopje, North Macedonia
 \begin{itemize}
-    \item Development of Nitrokey 3 management software.
+    \item \textbf{CGPA: 3.94/4.00} $\cdot$ Erasmus Mundus Scholarship.
+    \item Relevant coursework: Cryptography, Applied Cryptography, Cryptographic Engineering, Cryptographic Protocols, Coding Theory, Digital Identity and Trust.
 \end{itemize}
 
-\vspace{4pt}
+\vspace{3pt}
+\noindent\textbf{B.Tech. in Computer Science and Engineering (Specialization: Robotics)}\hfill\textit{2020 -- 2024}\\
+VIT-AP University, Andhra Pradesh, India $\cdot$ CGPA: 8.32/10.00
 
-\noindent\textbf{CTO} · Digital Fortress Pvt. Ltd. · January 2023 -- Present
+% RESEARCH EXPERIENCE
+\section*{Research Experience}
+
+\entry{Researcher}{Centre of Excellence in AI and Robotics, VIT-AP}{Feb. 2022 -- Present}
 \begin{itemize}
-    \item Architected and built a passwordless authentication backend from scratch in under 3 days, deployed at enterprise scale with SSO and CSP capabilities.
-    \item Led a team of 7 engineers building next-generation FIDO2-based authentication systems.
-    \item Deployed and maintained cloud infrastructure across Azure and Linux-based on-premises servers.
+    \item Investigate security limitations of FIDO2 and WebAuthn, including client-side trust assumptions and hardware authenticator implementations.
+    \item Design and experimentally evaluate post-quantum authentication systems, decentralized identity protocols, and hardware-backed security mechanisms.
+    \item Conduct applied research on secure computing and network architectures, with publications in IEEE Access, Telecommunication Systems, IEEE ICPADS, and IEEE ICDCS Workshops.
 \end{itemize}
 
-\vspace{4pt}
+% INDUSTRY EXPERIENCE
+\section*{Professional Experience}
 
-\noindent\textbf{Researcher} · Center of Excellence in AI and Robotics, VIT-AP · February 2022 -- Present
+\entry{Working Student / Software Development Intern}{Nitrokey GmbH}{June 2026 -- Present}
 \begin{itemize}
-    \item Researching passwordless authentication, FIDO2/passkeys, post-quantum cryptography, and IoT security.
-    \item 15+ publications across IEEE, Springer, Elsevier, and arXiv.
+    \item Develop and maintain software for Nitrokey hardware security keys, including security-key management and FIDO2 provisioning.
+    \item Designed and implemented enterprise authentication-key management infrastructure integrating physical authenticators with Microsoft Entra ID.
+    \item Developed parallel device provisioning workflows, management applications, and automated Azure infrastructure deployment tools.
 \end{itemize}
 
-\vspace{4pt}
-
-\noindent\textbf{Pentester Intern} · Fresh Digital · March 2022 -- April 2022
+\vspace{3pt}
+\entry{Co-Founder and CTO}{Digital Fortress Pvt. Ltd.}{Jan. 2023 -- Present}
 \begin{itemize}
-    \item Conducted penetration testing of production environments; identified compliance gaps and delivered remediation strategies.
+    \item Architected enterprise FIDO2 and WebAuthn authentication infrastructure, including single sign-on and credential service provider capabilities.
+    \item Led a team of seven engineers developing and deploying hardware-backed authentication systems.
+    \item Managed cloud and on-premises authentication infrastructure; conducted R\&D on post-quantum and decentralized authentication.
 \end{itemize}
 
-% ── RESEARCH INTERESTS ──────────────────────────────────────────────────────
-\section*{Research Interests}
-
-\noindent FIDO2 / Passkeys · Post-Quantum Cryptography · Passwordless Authentication · Cryptographic Protocols · Protocol Design · Systems Security · IoT Security · Networking · Decentralized Identity
-
-% ── SKILLS ──────────────────────────────────────────────────────────────────
-\section*{Skills}
-
-\noindent\textbf{Languages \& Tools:} Python, C, Java, Bash, Git, Linux, CUDA\\
-\textbf{Cryptography \& Security:} Cryptographic protocol design, FIDO2/WebAuthn, Post-Quantum Cryptography, PKI, ISO 7816\\
-\textbf{Platforms \& Infra:} Linux, bare-metal deployment, on-premises infrastructure, networking, Azure, SQL\\
-\textbf{Libraries:} Flask, python-fido2, pycryptodome, cbor2
-
-% ── NOTABLE ACHIEVEMENTS ────────────────────────────────────────────────────
-\section*{Notable Achievements}
-
+\vspace{3pt}
+\entry{Product Development Intern}{Infinite Consultancy B.V.}{Aug. 2023 -- Apr. 2024}
 \begin{itemize}
-    \item \textbf{Vulnerability 1721, FIDO Alliance} --- Reported NFC-based MITM attack affecting all NFC FIDO authenticators
-    \item \textbf{FIDO Developer Challenge India 2022, Top 3} --- FIDO Alliance organized global competition for developers building on FIDO2 specifications
-    \item \textbf{Peer Reviewer} --- IEEE Access (2 papers), IEEE ICECET 2024, Elsevier Cyber Security and Applications, Springer Telecommunication Systems (2 papers), Springer Nature Computer Science
-    \item \textbf{Hackathon Mentor} --- Status Code 1 (IIIT Kalyani $\times$ IISER Kolkata), FrostHacks 1.0 (Academy of Technology), HexaFalls 1.0 (JIS University)
-    \item \textbf{Vice President}, Null Chapter VIT-AP (2022--2023) --- organized CTF events, security workshops, FIDO2 demos; awarded Best Member 2021--22
+    \item Developed a smart card reader incorporating cryptographic functionality, ISO/IEC 7816, NFC, and USB HID technologies.
 \end{itemize}
 
-% ── SELECTED PROJECTS ───────────────────────────────────────────────────────
-\section*{Selected Projects}
+% PUBLICATIONS
+\newpage
+\section*{Selected Publications}
 
-\noindent\textbf{Mariana's Qubit} \textit{(Ongoing)} · \href{https://adityamitra5102.github.io/Marianas-Qubit}{\underline{read more}}\\
-Open-source, anonymous, decentralized internet stack that redefines the OSI model with privacy and censorship resistance as first principles.
+\noindent\textbf{Google Scholar: 85 citations $\cdot$ h-index: 6} (December 2026).\hfill
+\cvlink{https://scholar.google.com/citations?user=oXPSCNUAAAAJ}{Complete publication list}
 
-\vspace{4pt}
+\subhead{Journal Articles}
+\begin{enumerate}
+    \item \textbf{Mitra, A.}, Priya, V.\,S.\,D., Chakkaravarthy, S.\,S., Gosh, A., and Alshehri, M. Passkey in the Wooden Horse: A Deep Dive into Trojan Based Compromise of Passwordless Credentials. \textit{Telecommunication Systems}, 89, 131, 2026. \cvlink{https://doi.org/10.1007/s11235-026-01496-y}{DOI}.
+    \item Sethuraman, S.\,C., \textbf{Mitra, A.}, Li, K.-C., Ghosh, A., Gopinath, M., and Sukhija, N. Loki: A Physical Security Key Compatible IoT Based Lock for Protecting Physical Assets. \textit{IEEE Access}, 2022. \cvlink{https://doi.org/10.1109/ACCESS.2022.3216665}{DOI}.
+\end{enumerate}
 
-\noindent\textbf{PQC FIDO2 Security Key} · \href{https://github.com/AdityaMitra5102/RPi-PQC-FIDO-Key-Pin-support-ecdh}{\underline{read more}}\\
-First known implementation of a fully functional physical FIDO2 security key with post-quantum cryptography, built on Raspberry Pi and tested against Google, Windows Hello, and Apple.
+\subhead{Conference and Workshop Papers}
+\begin{enumerate}
+    \item \textbf{Mitra, A.}, Sethuraman, S.\,C., and Creutzburg, R. Verifiable Passkey: The Decentralized Authentication Standard. \textit{23rd International Conference on Informatics and Information Technologies (CIIT 2026), CyberMACS Workshop}. \cvlink{https://arxiv.org/abs/2512.21663}{Preprint} $\cdot$ \cvlink{https://ciit.finki.ukim.mk/proceedings/ciit-2026-proceedings.pdf}{Proceedings (p. 379)}.
+    \item \textbf{Mitra, A.}, Haroon, H., Shah, A.\,R., Rasooli, M.\,E., Nikolaev, B.\,I.\,D., and Ball\i, T. /dev/SDB: Software Defined Boot -- A Novel Standard for Diskless Booting Anywhere and Everywhere. \textit{CIIT 2026, CyberMACS Workshop}. \cvlink{https://arxiv.org/abs/2601.20629}{Preprint} $\cdot$ \cvlink{https://ciit.finki.ukim.mk/proceedings/ciit-2026-proceedings.pdf}{Proceedings (p. 385)}.
+    \item \textbf{Mitra, A.}, Ghosh, A., Sethuraman, S.\,C., Subramanian, A., Priya, V.\,S.\,D., and Babu, R.\,T.\,S. Blind Eye: Motion and Obstacle Detection Leveraging Wi-Fi. \textit{IEEE AVSS}, 2025, pp. 1--7. \cvlink{https://doi.org/10.1109/AVSS65446.2025.11149826}{DOI}.
+    \item Sethuraman, S.\,C., \textbf{Mitra, A.}, Ghosh, A., and Babu, R.\,T.\,S. TUSH-Key: Transferable User Secrets on Hardware Key. \textit{IEEE ICPADS}, 2024, pp. 176--185. \cvlink{https://doi.org/10.1109/ICPADS63350.2024.00032}{DOI}.
+    \item Ghosh, A., \textbf{Mitra, A.}, Chakkaravarthy, S.\,S., Priya, V.\,D., Anitha, S., and Babu, R.\,T.\,S. Saila: Human Interface Device (HID) Injection Protection with Smart Phone Based Passwordless Security. \textit{IEEE ICDCSW}, 2024, pp. 122--127. \cvlink{https://doi.org/10.1109/ICDCSW63686.2024.00023}{DOI}.
+\end{enumerate}
 
-\vspace{4pt}
+\subhead{Accepted Papers}
+\begin{enumerate}
+    \item \textbf{Mitra, A.}, Mandal, A.\,K., Shah, A.\,R., Naz, I., Yetkin, E.\,F., and Ball\i, T. SSHafe: A Real-Time SSH Brute Force Attack Detection and Novel Credential Rotation Standard. \textit{International Applied Cybersecurity Conference (IACyC 2026)}. \cvlink{https://arxiv.org/abs/2608.09066}{Preprint}.
+\end{enumerate}
 
-\noindent\textbf{PQRSTUV -- Open Source HSM} · \href{https://github.com/AdityaMitra5102/PQRSTUV-Docs}{\underline{read more}}\\
-Consumer-grade hardware HSM with post-quantum cryptographic guarantees, custom communication protocols, and IETF-aligned standards documentation.
+\subhead{Preprints}
+\begin{enumerate}
+    \item \textbf{Mitra, A.}, Tasnim, Q.\,F., and Trpcheska, H.\,M. SFDS: Selective File Disclosure System. \textit{arXiv}, 2026. \cvlink{https://arxiv.org/abs/2607.09370}{arXiv}.
+    \item \textbf{Mitra, A.}, and Sethuraman, S.\,C. The Qey: Implementation and Performance Study of Post Quantum Cryptography in FIDO2. \textit{arXiv}, 2025. \cvlink{https://arxiv.org/abs/2510.21353}{arXiv}.
+    \item \textbf{Mitra, A.}, Sethuraman, S.\,C., and Priya, V.\,S.\,D. CAHICHA: Computer Automated Hardware Interaction Test to Tell Computer and Humans Apart. \textit{arXiv}, 2025. \cvlink{https://arxiv.org/abs/2511.07841}{arXiv}.
+\end{enumerate}
 
-\vspace{4pt}
+% RESEARCH PROJECTS
+\newpage
+\section*{Selected Research Projects}
 
-\noindent\textbf{Loki} \textit{(Published in IEEE Access)} · \href{https://adityamitra5102.github.io/blog/loki.html}{\underline{read more}}\\
-FIDO2-compliant physical lock for protecting physical assets using RSA and cloud security --- among the first physical locks with seamless high-security FIDO2 access control.
-
-% ── HACKATHONS ──────────────────────────────────────────────────────────────
-\section*{Hackathons \& Competitions}
-
-\noindent Smart India Hackathon 2022 (Winner) · Microsoft Imagine Cup 2022 (India Runner-up) · INEX 2022 (Silver) · ACM ICPC 2021 (Regionalist) · ION\textless athon\textgreater~1.0 (Top 10) · Hackerearth Hack to Enable 2021 (6th)
-
-% ── CERTIFICATIONS ──────────────────────────────────────────────────────────
-\section*{Certifications}
-
-\noindent Cisco Certified Cybersecurity Associate (CCNA Cybersecurity), Cisco Certified Network Associate (CCNA), CompTIA SecurityX (CASP+), CompTIA CySA+, CompTIA Security+, CompTIA Network+, Microsoft SC-900, Microsoft AZ-900, Oracle Java SE 8 OCA, CLA (C Programmer) · \href{https://www.credly.com/users/aditya-mitra.a830b75a/badges}{\underline{All badges on Credly}}
-
-% ── PUBLICATIONS ────────────────────────────────────────────────────────────
-\section*{Publications}
-
-\noindent\textit{15+ total --- selected below. Full list on \href{https://scholar.google.com/citations?user=oXPSCNUAAAAJ}{\underline{Google Scholar}}.}
-
-\vspace{4pt}
-
+\noindent\textbf{Mariana's Qubit --- Post-Quantum Anonymous Network Architecture} \textit{(Ongoing)} $\cdot$ \cvlink{https://adityamitra5102.github.io/Marianas-Qubit}{Project website}
 \begin{itemize}
-    \item Mitra, A. et al. \textbf{Blind Eye: Motion and Obstacle Detection Leveraging Wi-Fi.} IEEE AVSS 2025, pp.~1--7. \href{https://doi.org/10.1109/AVSS65446.2025.11149826}{\underline{10.1109/AVSS65446.2025.11149826}}
-
-    \item Mitra, A. \& Ghosh, A. \textbf{FIDO2: A Comprehensive Study on Passwordless Authentication.} IJERA 14(7), pp.~58--63, 2024. \href{https://doi.org/10.9790/9622-14075863}{\underline{10.9790/9622-14075863}}
-
-    \item Mitra, A. et al. \textbf{/dev/SDB: Software Defined Boot.} arXiv, 2026. \textit{(Accepted \& Presented, IEEE CIIT 2023)} \href{https://doi.org/10.48550/arXiv.2601.20629}{\underline{10.48550/arXiv.2601.20629}}
-
-    \item Mitra, A. \& Sethuraman, S.\,C. \textbf{Verifiable Passkey: The Decentralized Authentication Standard.} arXiv, 2025. \textit{(Accepted \& Presented, IEEE CIIT 2023)} \href{https://doi.org/10.48550/ARXIV.2512.21663}{\underline{10.48550/ARXIV.2512.21663}}
-
-    \item Mitra, A. \& Sethuraman, S.\,C. \textbf{The Qey: PQC in FIDO2.} arXiv, 2025. \href{https://doi.org/10.48550/ARXIV.2510.21353}{\underline{10.48550/ARXIV.2510.21353}}
-
-    \item Sethuraman, S.\,C., Mitra, A. et al. \textbf{Loki: FIDO2 IoT Lock for Physical Asset Security.} IEEE Access, 2022. \href{https://doi.org/10.1109/ACCESS.2022.3216665}{\underline{10.1109/ACCESS.2022.3216665}}
-
-    \item Sethuraman, S.\,C., Mitra, A. et al. \textbf{TUSH-Key: Transferable User Secrets on Hardware Key.} IEEE ICPADS 2024, pp.~176--185. \href{https://doi.org/10.1109/ICPADS63350.2024.00032}{\underline{10.1109/ICPADS63350.2024.00032}}
-
-    \item Ghosh, A., Mitra, A. et al. \textbf{Saila: HID Injection Protection with Smartphone-based Passwordless Security.} IEEE ICDCSW 2024, pp.~122--127. \href{https://doi.org/10.1109/ICDCSW63686.2024.00023}{\underline{10.1109/ICDCSW63686.2024.00023}}
-
-    \item Cherukuri, A.\,K., Shaw, R., Ghosh, A., Mitra, A. et al. \textbf{FIDO2 Smart Medical Card for Healthcare.} Int.\ J.\ Critical Computer-Based Systems, 11(1/2), 2024. \href{https://doi.org/10.1504/ijccbs.2024.10064420}{\underline{10.1504/ijccbs.2024.10064420}}
+    \item Independently designed and implemented a decentralized anonymous network with IP-independent addressing and routing within the overlay.
+    \item Integrated ML-KEM key establishment and AES-GCM authenticated encryption; developed UDP-based transport, fragmentation, reassembly, and NAT traversal mechanisms.
+    \item Conducted preliminary evaluations across emulated and real-world networks, investigating connection reliability and latency under heterogeneous network conditions.
 \end{itemize}
+
+\vspace{3pt}
+\noindent\textbf{The Qey --- Post-Quantum FIDO2 Authenticator} $\cdot$ \cvlink{https://arxiv.org/abs/2510.21353}{Paper} $\cdot$ \cvlink{https://github.com/AdityaMitra5102/RPi-PQC-FIDO-Key-Pin-support-ecdh}{Source code}
+\begin{itemize}
+    \item Implemented a hardware authenticator supporting ML-DSA-44, ML-DSA-65, and ES256 on a Raspberry Pi Zero 2 W, with a custom CTAP implementation.
+    \item Benchmarked credential registration and authentication against classical cryptographic algorithms; measured mean authentication operation latencies of 17.8 ms for ML-DSA-44 and 30.7 ms for ML-DSA-65.
+    \item Demonstrated interoperability with an unmodified Windows 11 WebAuthn client and an adapted relying-party server.
+\end{itemize}
+
+\vspace{3pt}
+\noindent\textbf{Verifiable Passkey --- Decentralized Authentication Protocol} $\cdot$ \cvlink{https://arxiv.org/abs/2512.21663}{Paper} $\cdot$ \cvlink{https://github.com/AdityaMitra5102/VerifiablePasskey}{Repository}
+\begin{itemize}
+    \item Proposed an authentication architecture combining FIDO2 and verifiable credentials to address storage constraints of hardware authenticators and mitigate cross-service tracking risks associated with federated identity.
+\end{itemize}
+
+\vspace{3pt}
+\noindent\textbf{PQRSTUV --- Post-Quantum HSM Architecture} $\cdot$ \cvlink{https://github.com/AdityaMitra5102/PQRSTUV-Docs}{Technical documentation}
+\begin{itemize}
+    \item Designed an experimental hardware security module architecture based on commodity hardware and developed cryptographic communication protocol specifications.
+\end{itemize}
+
+% ACADEMIC SERVICE AND DISCLOSURE
+\section*{Security Research and Academic Service}
+\begin{itemize}
+    \item \textbf{Vulnerability disclosure, FIDO Alliance (Report \#1721):} Reported a client-side security issue involving NFC FIDO authenticators.
+    \item \textbf{Peer reviewer:} IEEE Access, Telecommunication Systems (Springer), SN Computer Science, Cyber Security and Applications (Elsevier), and IEEE ICECET 2024.
+\end{itemize}
+
+% AWARDS
+\section*{Honours and Awards}
+\begin{itemize}
+    \item Erasmus Mundus Scholarship, CyberMACS (2025).
+    \item Smart India Hackathon --- Winner (2022).
+    \item Microsoft Imagine Cup --- India Runner-up (2022).
+    \item FIDO Developer Challenge India --- Top 3 (2022).
+    \item India International Innovation and Invention Expo (INEX) --- Silver Award (2022).
+\end{itemize}
+
+% TECHNICAL EXPERTISE
+\section*{Technical Expertise}
+
+\noindent\textbf{Cryptography:} ML-KEM, ML-DSA, authenticated encryption, cryptographic protocol implementation, PKI.\\
+\textbf{Authentication and Identity:} FIDO2, WebAuthn, CTAP, SD-JWT, verifiable credentials, hardware authenticators.\\
+\textbf{Networking and Systems:} Anonymous overlay networks, network protocol design, Linux, UDP, NAT traversal, GNS3, embedded systems.\\
+\textbf{Programming:} Python, C, Java.
 
 \end{document}
